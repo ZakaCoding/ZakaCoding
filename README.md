@@ -1,6 +1,6 @@
 # Hey, I'm Zaka 👋
 
-**Full-stack developer. System tinkerer. Local AI enthusiast.**
+**Engineering lead by day. Full-stack builder. Local AI enthusiast.**
 
 I like building things end-to-end — from the UI and API to Docker, deployment, infrastructure, and lately, the AI running beside the code.
 
@@ -9,6 +9,20 @@ Most of my work lives somewhere between **web engineering, DevOps, and local AI*
 ~~~text
 code → break it → understand it → rebuild it better
 ~~~
+
+## 💼 Day job
+
+I'm an **IT Development Supervisor at [CKL Cargo Indonesia](https://cklcargo.com)**, leading a team of
+**11 people** (web, mobile, DevOps and sysadmin) that runs the company's logistics ERP,
+a multi-tenant HRIS SaaS and the AWS infrastructure behind them.
+Most of that code is private, so here's the short version:
+
+- 👥 Grew the team from **6 to 11**, run sprint planning and monthly 1-on-1s, and mentored one engineer into a supervisor role.
+- 🏢 **Werkspace**: multi-tenant HRIS SaaS (database-per-tenant, Laravel Octane + Reverb, Next.js, Flutter), shipped v1.0 in 19 days, with face recognition and fake-GPS detection for attendance.
+- 🚚 **Logistics ERP** (OMS, TMS, WMS, FMS, VMS): performance work such as 20 s → 2–5 s and 4.4 s → 0.03 s, and exports raised to 1M rows.
+- 🛠️ **DevOps**: blue/green deploys, Prometheus + Grafana + Loki across 14 servers, HashiCorp Vault, and an internal developer portal.
+
+---
 
 ## 🐒 What I'm building now
 
@@ -36,6 +50,13 @@ owa
 No cloud required. No telemetry. No external AI API keys.
 
 Just your machine, your model, and your code.
+
+### Design Studio
+
+A hosted design platform built on the open-source Penpot engine, with **Craft**, an AI design agent,
+plus an MCP server so your own AI tools can work on the canvas.
+
+→ [design.zakacoding.dev](https://design.zakacoding.dev)
 
 ---
 
@@ -134,12 +155,12 @@ Feel free to explore the repositories, open an issue, start a discussion, or bre
 
 ~~~text
 Zaka Noor
-Full-stack developer
-Builder of OwA 🐒
+IT Development Supervisor @ CKL Cargo · Full-stack developer
+Builder of OwA 🐒 and Design Studio
 Usually somewhere between code, containers, and a local LLM.
 ~~~
 
-🌐 [zakacoding.github.io](https://zakacoding.github.io)
+🌐 [zakacoding.dev](https://zakacoding.dev)
 
 ---
 
